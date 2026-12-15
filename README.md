@@ -1,12 +1,30 @@
-# Pulse
+<div align="center">
+  <h1>Pulse</h1>
+  <p><strong>📨 Receive text messages from a Kafka topic and log each one with Spring Boot.</strong></p>
+  <p>
+    <a href="#configure">⚙️ Configure</a> ·
+    <a href="#run-and-build">▶️ Run and build</a> ·
+    <a href="src/main/java/com/zufar/pulse/KafkaConsumerService.java">🎧 Listener</a> ·
+    <a href="https://github.com/Sunagatov/Pulse/issues">🐛 Issues</a>
+  </p>
+  <p>
+    <a href="build.gradle"><img alt="Java 17" src="https://img.shields.io/badge/Java_17-B45309?style=flat-square"></a>
+    <a href="build.gradle"><img alt="Spring Kafka" src="https://img.shields.io/badge/Spring_Kafka-357A38?style=flat-square"></a>
+  </p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+</div>
 
-A small Spring Boot Kafka consumer that receives string messages and logs them.
+## 🔍 Check one delivery
 
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
+1. Configure a test topic and a dedicated consumer group in the [environment settings](#configure).
+2. Start the consumer and wait for its partition assignment. Use your existing Kafka producer to send one distinctive value such as `pulse-demo-01`.
+3. Find that value in the application logs. If it is missing, compare the topic and group in [the configuration](src/main/resources/application.yml) with the [listener](src/main/java/com/zufar/pulse/KafkaConsumerService.java).
+
+Use synthetic text for this check because the listener logs the message content.
 
 ## What it does
 
