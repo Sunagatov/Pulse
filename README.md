@@ -12,11 +12,29 @@
     <a href="build.gradle"><img alt="Spring Kafka" src="https://img.shields.io/badge/Spring_Kafka-357A38?style=flat-square"></a>
   </p>
   <p>
+    <a href="https://github.com/Sunagatov/Pulse/releases/latest"><img src="https://img.shields.io/github/v/release/Sunagatov/Pulse?style=flat-square&amp;logo=github&amp;label=Release" alt="Latest release"></a>
+    <a href="https://github.com/users/Sunagatov/packages/container/package/pulse"><img src="https://img.shields.io/badge/GHCR-Linux%20AMD64-2563A5?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Linux AMD64 container packages"></a>
+  </p>
+  <p>
     <a href="https://buymeacoffee.com/lucky_1uck">
       <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
     </a>
   </p>
 </div>
+
+<a name="release-files"></a>
+
+## 📦 Release downloads
+
+[Release notes and files](https://github.com/Sunagatov/Pulse/releases/latest) · [Image digests](https://github.com/Sunagatov/Pulse/releases/download/v2026.12.15/images.lock.json) · [SHA256SUMS](https://github.com/Sunagatov/Pulse/releases/download/v2026.12.15/SHA256SUMS)
+
+[Linux AMD64 image](https://github.com/users/Sunagatov/packages/container/package/pulse) · [Executable JAR](https://github.com/Sunagatov/Pulse/releases/download/v2026.12.15/pulse-2026.12.15.jar)
+
+```sh
+docker pull ghcr.io/sunagatov/pulse:2026.12.15
+```
+
+Pass the environment settings listed under [Configure](#configure) at runtime. Use synthetic messages for testing.
 
 ## 🔍 Check one delivery
 
